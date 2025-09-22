@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/auth/Auth.tsx"],"sourcesContent":["'use client';\n\nimport { useRouter } from 'next/navigation';\nimport { useState } from 'react';\nimport { useForm } from 'react-hook-form';\n\nimport { IAuthForm } from '@/type/auth.types';\n\nexport function Auth() {\n\tconst { register, handleSubmit, reset } = useForm<IAuthForm>;\n\t({\n\t\tmode: 'onChange'\n\t});\n\n\tconst [isLoginForm, setIsLoginForm] = useState(false);\n\n\tconst { push } = useRouter();\n\n\treturn <div> Aith</div>;\n}\n"],"names":[],"mappings":";;;;;AAEA;AACA;AACA;AAJA;;;;;AAQO,SAAS;IACf,MAAM,EAAE,QAAQ,EAAE,YAAY,EAAE,KAAK,EAAE,GAAG,kQAAO;IACjD,CAAC;QACA,MAAM;IACP,CAAC;IAED,MAAM,CAAC,aAAa,eAAe,GAAG,IAAA,qWAAQ,EAAC;IAE/C,MAAM,EAAE,IAAI,EAAE,GAAG,IAAA,mSAAS;IAE1B,qBAAO,kYAAC;kBAAI;;;;;;AACb","debugId":null}}]
+}

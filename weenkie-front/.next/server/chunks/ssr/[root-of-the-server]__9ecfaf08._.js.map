@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/weenkie-front/src/app/providers.tsx"],"sourcesContent":["'use client';\n\nimport { QueryClient, QueryClientProvider } from '@tanstack/react-query';\nimport { ReactQueryDevtools } from '@tanstack/react-query-devtools';\nimport { PropsWithChildren, useState } from 'react';\n\nexport function Providers({ children }: PropsWithChildren) {\n\tconst [client] = useState(\n\t\tnew QueryClient({\n\t\t\tdefaultOptions: {\n\t\t\t\tqueries: {\n\t\t\t\t\trefetchOnWindowFocus: false\n\t\t\t\t}\n\t\t\t}\n\t\t})\n\t);\n\n\treturn (\n\t\t<QueryClientProvider client={client}>\n\t\t\t{children}\n\t\t\t<ReactQueryDevtools initialIsOpen={false} />\n\t\t</QueryClientProvider>\n\t);\n}\n"],"names":[],"mappings":";;;;;AAEA;AAAA;AACA;AACA;AAJA;;;;;AAMO,SAAS,UAAU,EAAE,QAAQ,EAAqB;IACxD,MAAM,CAAC,OAAO,GAAG,IAAA,qWAAQ,EACxB,IAAI,qQAAW,CAAC;QACf,gBAAgB;YACf,SAAS;gBACR,sBAAsB;YACvB;QACD;IACD;IAGD,qBACC,kYAAC,6SAAmB;QAAC,QAAQ;;YAC3B;0BACD,kYAAC,+XAAkB;gBAAC,eAAe;;;;;;;;;;;;AAGtC","debugId":null}}]
+}

@@ -1,0 +1,39 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/_cd8088f9._.js",
+        "server/edge/chunks/[root-of-the-server]__975ce613._.js",
+        "server/edge/chunks/turbopack-edge-wrapper_db78006b.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/i/:path*{(\\\\.json)}?",
+          "originalSource": "/i/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/auth/:path*{(\\\\.json)}?",
+          "originalSource": "/auth/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/pricing/:path*{(\\\\.json)}?",
+          "originalSource": "/pricing/:path*"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "owJjnaTXxByx1UKGf/Z+q+K/Yi9x4HkhFIcdGiDebGE=",
+        "__NEXT_PREVIEW_MODE_ID": "882dbfa81fcf52098c497fdd94dc6c04",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "d8881da41d58a88abced70aee8137d8da67a017873cb92dddd3ed14a9bcfa7c5",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "6492b33794e66e7c71c8317b725997ba3cfe4ac629bd3eb56080a22845be2015"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

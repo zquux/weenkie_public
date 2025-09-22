@@ -1,0 +1,81 @@
+/* [project]/src/app/i/tasks/list-view/ListView.module.css [app-client] (css) */
+@reference tailwindcss;
+
+.ListView-module__Bkl3ZG__table {
+  width: 100%;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__header {
+  grid-template-columns: 1.4fr .4fr .4fr 1fr;
+  display: grid;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__header, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__row, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading {
+  border-top-width: 1px;
+  border-color: var(--tw-border);
+  text-align: left;
+  white-space: nowrap;
+  border-radius: .25rem;
+  width: auto;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__header > div, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__row > div, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading > div {
+  border-right-width: 1px;
+  border-color: var(--tw-border);
+  padding: .5rem 1rem;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__header > div:last-child, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__row > div:last-child, .ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading > div:last-child {
+  border-width: 0;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading {
+  background-color: #0e0f0f;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading:hover {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__parentsWrapper .ListView-module__Bkl3ZG__colHeading > div {
+  padding-top: .75rem;
+  padding-bottom: .75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__addRow {
+  border-top-width: 1px;
+  border-color: var(--tw-border);
+  padding: .5rem 1rem;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__row {
+  grid-template-columns: 1.4fr .4fr .4fr 1fr;
+  font-weight: 400;
+  display: grid;
+  position: relative;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__row:hover {
+  background-color: #1c1f1f;
+}
+
+.ListView-module__Bkl3ZG__table .ListView-module__Bkl3ZG__row.ListView-module__Bkl3ZG__completed > div > span > input {
+  opacity: .5;
+  font-style: italic;
+  text-decoration: line-through;
+}
+
+.ListView-module__Bkl3ZG__table > div > span .ListView-module__Bkl3ZG__grip {
+  opacity: .2;
+  margin-left: -.75rem;
+  margin-right: -.25rem;
+  transition-property: opacity;
+}
+
+.ListView-module__Bkl3ZG__table > div > span .ListView-module__Bkl3ZG__grip:hover, .ListView-module__Bkl3ZG__table > div > span .ListView-module__Bkl3ZG__grip:active {
+  opacity: 1;
+}
+
+/*# sourceMappingURL=src_app_i_tasks_list-view_ListView_module_css_bad6b30c._.single.css.map*/

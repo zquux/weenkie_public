@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/stripe/sucess/page.tsx"],"sourcesContent":["export default function SuccessPage() {\n\treturn (\n\t\t<main style={{ maxWidth: 560, margin: '80px auto', padding: 16 }}>\n\t\t\t<h1>Payment Successful ✅</h1>\n\t\t\t<p>Thanks! Your test payment completed.</p>\n\t\t\t<a href='/'>Go home</a>\n\t\t</main>\n\t);\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACvB,qBACC,kYAAC;QAAK,OAAO;YAAE,UAAU;YAAK,QAAQ;YAAa,SAAS;QAAG;;0BAC9D,kYAAC;0BAAG;;;;;;0BACJ,kYAAC;0BAAE;;;;;;0BACH,kYAAC;gBAAE,MAAK;0BAAI;;;;;;;;;;;;AAGf","debugId":null}}]
+}

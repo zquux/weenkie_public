@@ -1,0 +1,91 @@
+@reference tailwindcss;
+
+.table {
+  width: 100%;
+}
+
+.table .header {
+  display: grid;
+  grid-template-columns: 1.4fr 0.4fr 0.4fr 1fr; /* use raw CSS for this */
+}
+
+.table .header,
+.table .parentsWrapper .row,
+.table .parentsWrapper .colHeading {
+  border-radius: 0.25rem;           /* rounded */
+  border-top-width: 1px;            /* border-t */
+  border-color: var(--tw-border);   /* border-border */
+  text-align: left;
+  width: auto;
+  white-space: nowrap;
+}
+
+.table .header > div,
+.table .parentsWrapper .row > div,
+.table .parentsWrapper .colHeading > div {
+  border-right-width: 1px;          /* border-r */
+  border-color: var(--tw-border);   /* border-border */
+  padding-top: 0.5rem;              /* py-2 */
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;               /* px-4 */
+  padding-right: 1rem;
+}
+
+.table .header > div:last-child,
+.table .parentsWrapper .row > div:last-child,
+.table .parentsWrapper .colHeading > div:last-child {
+  border-width: 0;                  /* border-0 */
+}
+
+.table .parentsWrapper .colHeading {
+  background-color: #0e0f0f;
+}
+
+.table .parentsWrapper .colHeading:hover {
+  background-color: transparent;
+}
+
+.table .parentsWrapper .colHeading > div {
+  font-weight: 600;                 /* font-semibold */
+  font-size: 1.25rem;               /* text-xl */
+  padding-top: 0.75rem;             /* py-3 */
+  padding-bottom: 0.75rem;
+}
+
+.table .addRow {
+  padding-top: 0.5rem;              /* py-2 */
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;               /* px-4 */
+  padding-right: 1rem;
+  border-top-width: 1px;            /* border-t */
+  border-color: var(--tw-border);
+}
+
+.table .row {
+  font-weight: 400;                 /* font-normal */
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.4fr 0.4fr 0.4fr 1fr; /* raw CSS */
+}
+
+.table .row:hover {
+  background-color: #1c1f1f;
+}
+
+.table .row.completed > div > span > input {
+  font-style: italic;
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.table > div > span .grip {
+  opacity: 0.2;
+  transition-property: opacity;
+  margin-left: -0.75rem;            
+  margin-right: -0.25rem;           
+}
+
+.table > div > span .grip:hover,
+.table > div > span .grip:active {
+  opacity: 1;
+}

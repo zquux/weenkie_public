@@ -1,0 +1,9 @@
+{
+  "/i/interviews/page": "app/i/interviews/page.js",
+  "/i/page": "app/i/page.js",
+  "/i/settings/page": "app/i/settings/page.js",
+  "/i/tasks/page": "app/i/tasks/page.js",
+  "/page": "app/page.js",
+  "/pricing/page": "app/pricing/page.js",
+  "/pricing/success/page": "app/pricing/success/page.js"
+}

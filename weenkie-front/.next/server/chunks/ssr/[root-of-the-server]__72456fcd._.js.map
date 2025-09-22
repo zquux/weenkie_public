@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/components/ui/Heading.tsx"],"sourcesContent":["interface IHeading {\n\ttitle: string;\n}\n\nexport function Heading({ title }: IHeading) {\n\treturn (\n\t\t<div>\n\t\t\t<h1 className='text-3xl font-medium text-white'>{title}</h1>\n\t\t\t<div className='my-3 h-0.5 bg-border w-full'></div>\n\t\t</div>\n\t);\n}\n"],"names":[],"mappings":";;;;;;AAIO,SAAS,QAAQ,EAAE,KAAK,EAAY;IAC1C,qBACC,kYAAC;;0BACA,kYAAC;gBAAG,WAAU;0BAAmC;;;;;;0BACjD,kYAAC;gBAAI,WAAU;;;;;;;;;;;;AAGlB","debugId":null}},
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/i/page.tsx"],"sourcesContent":["import type { Metadata } from 'next';\n\nimport { Heading } from '@/components/ui/Heading';\n\nimport { NO_INDEX_PAGE } from '@/constants/seo.constants';\n\nexport const metadata: Metadata = {\n\ttitle: 'Dashboard',\n\t...NO_INDEX_PAGE\n};\n\nexport default function DashboardPage() {\n\treturn (\n\t\t<div>\n\t\t\t<Heading title='Statistics' />\n\t\t</div>\n\t);\n}\n"],"names":[],"mappings":";;;;;;;AAEA;AAEA;;;;AAEO,MAAM,WAAqB;IACjC,OAAO;IACP,GAAG,qJAAa;AACjB;AAEe,SAAS;IACvB,qBACC,kYAAC;kBACA,cAAA,kYAAC,8IAAO;YAAC,OAAM;;;;;;;;;;;AAGlB","debugId":null}}]
+}

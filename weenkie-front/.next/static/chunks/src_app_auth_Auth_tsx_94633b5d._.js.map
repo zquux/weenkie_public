@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/auth/Auth.tsx"],"sourcesContent":["'use client';\n\nexport function Auth() {\n\treturn <div> Aith</div>;\n}\n"],"names":[],"mappings":";;;;;AAAA;;AAEO,SAAS;IACf,qBAAO,iVAAC;kBAAI;;;;;;AACb;KAFgB","debugId":null}}]
+}

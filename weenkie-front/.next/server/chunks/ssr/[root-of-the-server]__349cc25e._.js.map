@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/auth/Auth.tsx"],"sourcesContent":["export function Auth() {\n\treturn <div> Aith</div>;\n}\n"],"names":[],"mappings":";;;;;;AAAO,SAAS;IACf,qBAAO,kYAAC;kBAAI;;;;;;AACb","debugId":null}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/auth/page.tsx"],"sourcesContent":["import type { Metadata } from 'next';\n\nimport { NO_INDEX_PAGE } from '@/constants/seo.constants';\n\nimport { Auth } from './Auth';\n\nexport const metadata: Metadata = {\n\ttitle: 'Auth',\n\t...NO_INDEX_PAGE\n};\n\nexport default function AuthPage() {\n\treturn <Auth />;\n}\n"],"names":[],"mappings":";;;;;;;AAEA;AAEA;;;;AAEO,MAAM,WAAqB;IACjC,OAAO;IACP,GAAG,qJAAa;AACjB;AAEe,SAAS;IACvB,qBAAO,kYAAC,mIAAI;;;;;AACb","debugId":null}}]
+}

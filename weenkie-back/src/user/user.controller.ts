@@ -1,0 +1,26 @@
+import { Controller, Get, Post, Body, Patch, Param, Delete, UsePipes, ValidationPipe, HttpCode, Put } from '@nestjs/common';
+import { UserService } from './user.service';
+import { Auth } from 'src/auth/decorators/auth.decorator';
+import { currentUser } from 'src/auth/decorators/user.decorator';
+import { UserDto } from './user.dto';
+
+
+@Controller('user/profile')
+export class UserController {
+  constructor(private readonly userService: UserService) {}
+
+  @Get()
+  @Auth()
+  async profile(@currentUser('id') id:string) {
+    return this.userService.getProfile(id)
+  }
+
+  @UsePipes(new ValidationPipe())
+  @HttpCode(200)
+  @Put()
+  @Auth()
+  async updateProfile(@currentUser('id') id:string, @Body() dto: UserDto) {
+    return this.userService.update(id, dto)
+  }
+
+}

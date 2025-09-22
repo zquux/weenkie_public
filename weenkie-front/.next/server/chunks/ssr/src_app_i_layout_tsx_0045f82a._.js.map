@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vladyslav/Desktop/red-planner/red-planner-front/src/app/i/layout.tsx"],"sourcesContent":["import { PropsWithChildren } from 'react';\n\nexport default function Layout({ children }: PropsWithChildren<unknown>) {\n\treturn <DashboardLayout></DashboardLayout>;\n}\n"],"names":[],"mappings":";;;;;;AAEe,SAAS,OAAO,EAAE,QAAQ,EAA8B;IACtE,qBAAO,kYAAC;;;;;AACT","debugId":null}}]
+}

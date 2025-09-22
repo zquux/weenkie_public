@@ -1,0 +1,11 @@
+/* [project]/src/components/ui/task-edit/date-picker/DatePicker.css [app-client] (css) */
+.rdp {
+  --rdp-cell-size: 32px;
+  --rdp-caption-font-size: 17px;
+  --rdp-background-color: rgba(255, 255, 255, .2);
+  --rdp-accent-color: #7551ff;
+  margin: .25rem;
+  font-size: 85%;
+}
+
+/*# sourceMappingURL=src_components_ui_task-edit_date-picker_DatePicker_css_bad6b30c._.single.css.map*/
